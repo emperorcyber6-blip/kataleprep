@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Katale Prep School | Kampala, Uganda</title>
+    <meta name="description" content="Get in touch with Katale Prep School.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            padding: 120px 0 60px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(6, 9, 19, 0.95) 0%, rgba(6, 9, 19, 0) 100%);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar glass">
+        <div class="logo">Katale Prep</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="active-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <div class="page-header reveal fade-up">
+        <div class="container">
+            <h1>Contact Us</h1>
+        </div>
+    </div>
+
+    <section id="contact" class="contact section alt-bg" style="padding-top: 20px;">
+        <div class="container">
+            <div class="section-title reveal fade-up">
+                <h2>Get in Touch With Us</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info glass reveal fade-right">
+                    <h3>Contact Details</h3>
+                    <p>We would love to hear from you. Reach out to us for admission inquiries, school visits, or
+                        general information.</p>
+                    <ul class="info-list">
+                        <li><strong>Campus:</strong> Nalumunye - Entebbe Road area, Kampala, Uganda</li>
+                        <li><strong>Phone:</strong> +256 000 000 000</li>
+                        <li><strong>Email:</strong> kataleprep@gmail.com</li>
+                        <li><strong>Facebook:</strong> <a href="#">Katale Prep School</a></li>
+                    </ul>
+                </div>
+
+                <div class="contact-form glass reveal fade-left wait-1">
+                    <form id="form">
+                        <div class="input-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="contact-details" required placeholder=" ">
+                            <label for="contact-details">Email or Phone Number</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn primary-btn w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="glass-footer">
+        <div class="container text-center">
+            <h3 class="footer-logo">Katale Prep School</h3>
+            <p>&copy; <span id="year"></span> Katale Prep School. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Katale Prep School | Kampala, Uganda</title>
+    <meta name="description" content="Life at Katale Prep School.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            padding: 120px 0 60px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(6, 9, 19, 0.95) 0%, rgba(6, 9, 19, 0) 100%);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar glass">
+        <div class="logo">Katale Prep</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="gallery.html" class="active-link">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <div class="page-header reveal fade-up">
+        <div class="container">
+            <h1>Gallery</h1>
+        </div>
+    </div>
+
+    <section id="gallery" class="gallery section" style="padding-top: 20px;">
+        <div class="container">
+            <div class="section-title reveal fade-up">
+                <h2>Life at Katale Prep School</h2>
+                <div class="underline"></div>
+            </div>
+            <p class="text-center intro-text reveal fade-up wait-1">Explore the vibrant life of our pupils! From focused
+                classroom sessions and reading programs to joyful graduation ceremonies and celebrations of P.7
+                successes.</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item glass reveal zoom" id="gal-1"
+                    style="background-image: url('images/hero.png');">
+                    <div class="g-overlay"><span>Classroom Learning</span></div>
+                </div>
+                <div class="gallery-item glass reveal zoom wait-1" id="gal-2"
+                    style="background-image: url('images/reading.png');">
+                    <div class="g-overlay"><span>Reading Programs</span></div>
+                </div>
+                <div class="gallery-item glass reveal zoom wait-2" id="gal-grad"
+                    style="background-image: url('images/graduation.png');">
+                    <div class="g-overlay"><span>P.7 Graduation</span></div>
+                </div>
+                <div class="gallery-item glass reveal zoom wait-3" id="gal-4"
+                    style="background-image: url('images/hero.png');">
+                    <div class="g-overlay"><span>School Environment</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="glass-footer">
+        <div class="container text-center">
+            <h3 class="footer-logo">Katale Prep School</h3>
+            <p>&copy; <span id="year"></span> Katale Prep School. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
